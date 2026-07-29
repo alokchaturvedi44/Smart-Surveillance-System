@@ -1,11 +1,11 @@
-# 🎥 Smart Surveillance System
+# Smart Surveillance System
 **B.Tech CSE Final Year Project**
 
 AI/ML-powered real-time threat detection using your laptop webcam.
 
 ---
 
-## 📋 Features
+## Features
 
 | Detection | Method |
 |-----------|--------|
@@ -17,7 +17,7 @@ AI/ML-powered real-time threat detection using your laptop webcam.
 
 ---
 
-## 🗂️ Folder Structure
+## Folder Structure
 
 ```
 smart_surveillance/
@@ -37,7 +37,7 @@ smart_surveillance/
 
 ---
 
-## 🚀 Step-by-Step Setup & Run
+## Step-by-Step Setup & Run
 
 ### Step 1 — Prerequisites
 - Python 3.9, 3.10, or 3.11 (3.12 may have mediapipe issues)
@@ -76,8 +76,6 @@ pip install -r requirements.txt
 
 This installs: `streamlit`, `opencv-python`, `mediapipe`, `numpy`, `Pillow`
 
-> ⏳ First install takes 2–5 minutes (mediapipe is large)
-
 ---
 
 ### Step 4 — Run the Application
@@ -106,7 +104,7 @@ Your browser will automatically open to `http://localhost:8501`
 
 ---
 
-## ⚙️ Configuration Options (Sidebar)
+## Configuration Options (Sidebar)
 
 | Setting | Description |
 |---------|-------------|
@@ -142,20 +140,6 @@ pip install mediapipe --pre
 - Ensure good lighting
 - Keep 1–2 meters from the camera
 
----
-
-## 🧠 Tech Stack
-
-| Component | Technology |
-|-----------|-----------|
-| UI Framework | Streamlit |
-| Pose Estimation | MediaPipe Pose |
-| Hand Tracking | MediaPipe Hands |
-| Person Detection | OpenCV HOG + SVM |
-| Computer Vision | OpenCV |
-| Numerical Computing | NumPy |
-
----
 
 ## 📌 Project Info
 
